@@ -4,6 +4,7 @@
 
 - 💼 Update & feature scripting at **Inter** — [Burgerz](https://www.roblox.com/games/99817148924004/Burgerz) (62M visits), [Rob the place](https://www.roblox.com/games/17483941801/Rob-the-place) (60M visits), and more
 - 🟢 Built a **real-time analytics platform** for Roblox games (Luau SDK + Node/Postgres backend + live dashboard) because waiting 24–48h for official stats is too slow
+- 💸 Shipped [**Become an Scammer Billionaire**](https://www.roblox.com/games/80315788625581/Become-an-Scammer-Billionaire) solo — 60K+ visits since June 2026
 - 💥 Currently building **BOOM BASE**, a plot-based build-and-destroy game
 - 🔒 ProfileService believer — data corruption is a choice, and I don't make it
 
